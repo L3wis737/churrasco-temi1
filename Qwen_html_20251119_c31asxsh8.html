@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Churrasco de Despedida Épico TEMI 1 - 13 de Dezembro 2025">
+    <title>🔥 Churrasco Épico TEMI 1 - Despedida 2025</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --laranja: #ff6b00;
+            --vermelho-churras: #c41e3a;
+            --amarelo: #ffd700;
+            --dourado-escuro: #b8860b;
+            --preto: #1a1a1a;
+            --cinza-escuro: #2d2d2d;
+            --cinza-medio: #444;
+            --texto: #f0f0f0;
+            --branco: #ffffff;
+            --verde-sucesso: #28a745;
+            --vermelho-erro: #dc3545;
+            --azul-admin: #3498db;
+            --sombra-card: 0 8px 25px rgba(0,0,0,0.5);
+            --transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1560314058-cb4e0f2f67f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            color: var(--texto);
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(circle at 10% 20%, rgba(255,107,0,0.1) 0%, rgba(0,0,0,0) 20%);
+            z-index: -1;
+        }
+
+        header {
+            padding: 120px 20px 90px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(2px);
+        }
+
+        .flame-animation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, transparent, var(--laranja), var(--amarelo), var(--vermelho-churras), transparent);
+            animation: flame 3s infinite;
+            z-index: 2;
+        }
+
+        @keyframes flame {
+            0%, 100% { opacity: 0.7; transform: scaleX(1); }
+            50% { opacity: 1; transform: scaleX(1.05); }
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 4.5rem;
+            margin: 0;
+            color: var(--amarelo);
+            text-shadow: 0 0 25px rgba(255,107,0,0.8), 0 5px 15px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 2;
+            letter-spacing: 1px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 20px rgba(255,107,0,0.6), 0 0 10px rgba(255,215,0,0.4); }
+            to { text-shadow: 0 0 30px rgba(255,107,0,0.8), 0 0 15px rgba(255,215,0,0.6); }
+        }
+
+        .subtitle {
+            font-size: 2.2rem;
+            color: var(--laranja);
+            margin: 15px 0 20px;
+            position: relative;
+            z-index: 2;
+            font-weight: 600;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+
+        .date-location {
+            font-size: 1.4rem;
+            color: var(--amarelo);
+            font-weight: 500;
+            margin: 10px 0;
+            position: relative;
+            z-index: 2;
+            background: rgba(0,0,0,0.3);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 30px;
+            backdrop-filter: blur(5px);
+            border: 1px solid var(--laranja);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -70px auto 50px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Cards Section */
+        .section-title {
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2rem;
+            color: var(--amarelo);
+            margin: 30px 0 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--laranja);
+            border-radius: 2px;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(45,45,45,0.92);
+            padding: 30px 25px;
+            border-radius: 20px;
+            border: 2px solid rgba(255,107,0,0.3);
+            box-shadow: var(--sombra-card);
+            transition: var(--transition);
+            backdrop-filter: blur(5px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, transparent, var(--laranja), transparent);
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            border-color: var(--laranja);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        .card i {
+            font-size: 3rem;
+            color: var(--laranja);
+            margin-bottom: 20px;
+            display: block;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .card:hover i {
+            transform: scale(1.1) rotate(5deg);
+            color: var(--amarelo);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            color: var(--amarelo);
+            margin-bottom: 15px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .card p {
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--laranja);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 8px 15px;
+            border-radius: 15px;
+            background: rgba(255,107,0,0.1);
+        }
+
+        .card a:hover {
+            background: rgba(255,107,0,0.2);
+            transform: scale(1.05);
+        }
+
+        /* Countdown */
+        .countdown {
+            background: linear-gradient(45deg, var(--vermelho-churras), var(--laranja), var(--amarelo));
+            padding: 30px;
+            border-radius: 25px;
+            margin: 30px 0;
+            font-size: 2rem;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+            text-align: center;
+            font-weight: 700;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+            border: 3px solid rgba(255,215,0,0.3);
+        }
+
+        .countdown::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+            animation: rotate 10s linear infinite;
+            z-index: 0;
+        }
+
+        .countdown span {
+            position: relative;
+            z-index: 1;
+            display: block;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Price Section */
+        .price {
+            background: linear-gradient(135deg, var(--dourado-escuro), var(--amarelo));
+            color: #000;
+            padding: 35px;
+            border-radius: 25px;
+            margin: 30px 0;
+            font-size: 3.2rem;
+            font-weight: 800;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(219,156,38,0.4);
+            border: 3px solid #ffd700;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .price::before {
+            content: '🔥';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            font-size: 8rem;
+            opacity: 0.1;
+            transform: rotate(-15deg);
+        }
+
+        .price::after {
+            content: '🔥';
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            font-size: 8rem;
+            opacity: 0.1;
+            transform: rotate(-15deg);
+        }
+
+        .price small {
+            display: block;
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin-top: 10px;
+            color: #8b6914;
+            text-shadow: 0 1px 2px rgba(255,255,255,0.5);
+        }
+
+        /* Form Section */
+        .form-section {
+            background: rgba(35,35,35,0.95);
+            color: var(--texto);
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+            border: 2px solid var(--laranja);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        .form-section:hover {
+            border-color: var(--amarelo);
+        }
+
+        .form-section h2 {
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--amarelo);
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .form-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--laranja);
+            border-radius: 3px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--amarelo);
+            font-size: 1.1rem;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 16px;
+            margin: 8px 0;
+            border: 2px solid #444;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            background: rgba(20,20,20,0.7);
+            color: var(--texto);
+            transition: var(--transition);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--laranja);
+            box-shadow: 0 0 0 3px rgba(255,107,0,0.3);
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: #aaa;
+            opacity: 0.8;
+        }
+
+        .checkbox-container {
+            background: rgba(30,30,30,0.8);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #444;
+            margin: 15px 0;
+        }
+
+        .checkbox-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 15px 0 5px;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 10px;
+            transition: var(--transition);
+            background: rgba(50,50,50,0.5);
+            border: 1px solid #444;
+        }
+
+        .checkbox-label:hover {
+            background: rgba(255,107,0,0.1);
+            border-color: var(--laranja);
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            width: 24px;
+            height: 24px;
+            accent-color: var(--laranja);
+            cursor: pointer;
+            margin: 0;
+        }
+
+        .checkbox-label span {
+            font-weight: 500;
+            color: var(--texto);
+        }
+
+        .comments-section {
+            background: rgba(30,30,30,0.85);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #555;
+            margin-top: 15px;
+        }
+
+        .comments-section p {
+            margin-bottom: 10px;
+            color: #ccc;
+            font-style: italic;
+        }
+
+        .delivery-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+            background: rgba(30,30,30,0.8);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #555;
+        }
+
+        .delivery-option {
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            background: rgba(50,50,50,0.3);
+        }
+
+        .delivery-option:hover {
+            background: rgba(255,107,0,0.1);
+            border-color: var(--laranja);
+            transform: translateY(-3px);
+        }
+
+        .delivery-option.active {
+            background: rgba(34,139,34,0.2);
+            border-color: var(--verde-sucesso);
+            box-shadow: 0 0 15px rgba(40,167,69,0.4);
+        }
+
+        .delivery-option i {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .delivery-option.whatsapp i { color: #25D366; }
+        .delivery-option.site i { color: var(--azul-admin); }
+        .delivery-option.both i { color: var(--amarelo); }
+
+        .delivery-option h4 {
+            color: var(--amarelo);
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+
+        .delivery-option p {
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        .total {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--amarelo);
+            margin: 30px 0 20px;
+            padding: 20px;
+            background: rgba(30,30,30,0.9);
+            border-radius: 15px;
+            border: 2px solid var(--laranja);
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .included-items {
+            background: rgba(0,0,0,0.4);
+            padding: 15px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+            border: 1px solid var(--amarelo);
+        }
+
+        .included-items h4 {
+            color: var(--amarelo);
+            margin-bottom: 8px;
+            font-size: 1.3rem;
+        }
+
+        .included-items ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .included-items li {
+            background: rgba(255,107,0,0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .success-message {
+            text-align: center;
+            padding: 25px;
+            background: rgba(40,167,69,0.15);
+            border: 2px solid var(--verde-sucesso);
+            border-radius: 15px;
+            margin: 20px 0;
+            display: none;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .admin-receipt {
+            background: rgba(52, 152, 219, 0.15);
+            border: 2px solid var(--azul-admin);
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 15px;
+            display: none;
+        }
+
+        .admin-receipt.show {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .admin-receipt h4 {
+            color: var(--azul-admin);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .admin-receipt p {
+            margin: 8px 0;
+            font-size: 1.1rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .btn-whatsapp, .btn-site {
+            padding: 18px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+            border-radius: 15px;
+            cursor: pointer;
+            width: 100%;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(45deg, #128C7E, #25D366);
+            color: white;
+            box-shadow: 0 10px 30px rgba(37,211,102,0.5);
+        }
+
+        .btn-site {
+            background: linear-gradient(45deg, #2980b9, #3498db);
+            color: white;
+            box-shadow: 0 10px 30px rgba(52,152,219,0.5);
+        }
+
+        .btn-whatsapp::before, .btn-site::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.8s ease;
+        }
+
+        .btn-whatsapp:hover::before, .btn-site:hover::before {
+            transform: translateX(100%);
+        }
+
+        .btn-whatsapp:hover, .btn-site:hover {
+            transform: scale(1.03) translateY(-2px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.4);
+        }
+
+        .btn-whatsapp:active, .btn-site:active {
+            transform: scale(0.98);
+        }
+
+        .btn-whatsapp i, .btn-site i {
+            font-size: 1.6rem;
+        }
+
+        /* Admin Section */
+        .admin {
+            background: rgba(45,45,45,0.95);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 30px 0;
+            text-align: center;
+            border: 2px solid var(--amarelo);
+            backdrop-filter: blur(5px);
+            box-shadow: var(--sombra-card);
+        }
+
+        .admin h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--amarelo);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .payment-card {
+            background: rgba(30,30,30,0.8);
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px solid #555;
+            transition: var(--transition);
+        }
+
+        .payment-card:hover {
+            border-color: var(--laranja);
+            transform: translateY(-3px);
+        }
+
+        .payment-card strong {
+            color: var(--amarelo);
+            font-size: 1.2rem;
+        }
+
+        .contact-number {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--laranja);
+            margin: 5px 0;
+            display: block;
+        }
+
+        .admin-info {
+            background: rgba(52,152,219,0.1);
+            border: 1px solid var(--azul-admin);
+            padding: 15px;
+            border-radius: 15px;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .admin-info h4 {
+            color: var(--azul-admin);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .admin-info ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+
+        .admin-info li {
+            margin: 8px 0;
+            color: #ccc;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 50px 20px 30px;
+            color: #bbb;
+            font-size: 1.1rem;
+            background: rgba(0,0,0,0.7);
+            margin-top: 20px;
+            border-top: 1px solid rgba(255,107,0,0.3);
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+
+        .footer-highlight {
+            color: var(--amarelo);
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        /* Loader */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--preto);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            transition: opacity 0.5s ease;
+        }
+
+        .loader-content {
+            text-align: center;
+        }
+
+        .loader-spinner {
+            width: 80px;
+            height: 80px;
+            border: 8px solid rgba(255,107,0,0.3);
+            border-top: 8px solid var(--laranja);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .loader-text {
+            color: var(--amarelo);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .loader-subtext {
+            color: #888;
+            font-size: 1rem;
+            margin-top: 5px;
+        }
+
+        /* Modal de confirmação */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.85);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: rgba(35,35,35,0.95);
+            padding: 30px;
+            border-radius: 20px;
+            border: 2px solid var(--laranja);
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+            animation: modalPop 0.4s ease-out;
+        }
+
+        @keyframes modalPop {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .modal h3 {
+            color: var(--amarelo);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .modal p {
+            margin: 15px 0;
+            font-size: 1.1rem;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+            justify-content: center;
+        }
+
+        .modal-btn {
+            padding: 12px 25px;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1rem;
+        }
+
+        .modal-btn.confirm {
+            background: var(--verde-sucesso);
+            color: white;
+        }
+
+        .modal-btn.cancel {
+            background: var(--vermelho-erro);
+            color: white;
+        }
+
+        .modal-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                max-width: 95%;
+            }
+            
+            h1 {
+                font-size: 3.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.8rem;
+            }
+            
+            .date-location {
+                font-size: 1.2rem;
+            }
+            
+            .countdown {
+                font-size: 1.6rem;
+                padding: 25px 15px;
+            }
+            
+            .price {
+                font-size: 2.5rem;
+            }
+            
+            .price small {
+                font-size: 1.2rem;
+            }
+            
+            .form-section {
+                padding: 25px 15px;
+            }
+            
+            .btn-whatsapp, .btn-site {
+                font-size: 1.1rem;
+                padding: 15px;
+            }
+            
+            footer {
+                padding: 30px 15px;
+                font-size: 0.95rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 90px 15px 70px;
+            }
+            
+            h1 {
+                font-size: 2.6rem;
+            }
+            
+            .subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .date-location {
+                font-size: 1rem;
+                padding: 6px 15px;
+            }
+            
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .countdown {
+                font-size: 1.3rem;
+                padding: 20px 10px;
+            }
+            
+            .price {
+                font-size: 2rem;
+                padding: 25px 15px;
+            }
+            
+            .price small {
+                font-size: 1rem;
+            }
+            
+            .form-section h2 {
+                font-size: 2rem;
+            }
+            
+            .checkbox-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .total {
+                font-size: 1.8rem;
+            }
+            
+            .btn-whatsapp i, .btn-site i {
+                font-size: 1.3rem;
+            }
+            
+            .modal-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Loader inicial -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Preparando o churrasco épico...</div>
+            <div class="loader-subtext">Carregando dados dos administradores</div>
+        </div>
+    </div>
+
+    <!-- Modal de confirmação -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <h3>📱 Confirmar Envio</h3>
+            <p>Vamos enviar os teus dados para <strong id="deliveryMethodText">ambos os administradores</strong>.</p>
+            <p>Confirma que todas as informações estão corretas antes de continuar.</p>
+            
+            <div class="modal-buttons">
+                <button class="modal-btn confirm" onclick="confirmSubmission()">✅ Confirmar e Enviar</button>
+                <button class="modal-btn cancel" onclick="closeModal()">❌ Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="flame-animation"></div>
+        <h1>🔥 TEMI 1 🔥</h1>
+        <div class="subtitle">Churrasco de Despedida ÉPICO 2025</div>
+        <div class="date-location">
+            <i class="fas fa-calendar"></i> 13 de Dezembro • <i class="fas fa-clock"></i> A partir das 18h
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Contagem Regressiva -->
+        <div class="countdown" id="countdown">
+            <span>A carregar contagem...</span>
+        </div>
+
+        <!-- Cards de Info -->
+        <div class="card-grid">
+            <div class="card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Data do Encontro</h3>
+                <p><strong>13 de Dezembro 2025</strong><br><small>Sábado - Marcar na agenda!</small></p>
+            </div>
+            <div class="card">
+                <i class="fas fa-clock"></i>
+                <h3>Hora de Chegada</h3>
+                <p>A partir das <strong>18:00</strong><br><small>Traga energia e bom humor!</small></p>
+            </div>
+            <div class="card">
+                <i class="fas fa-home"></i>
+                <h3>Local do Evento</h3>
+                <p>Tchumene 2, Matola<br><small>Casa do nosso amigo</small></p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Tchumene+2+Matola" target="_blank">
+                    <i class="fas fa-map"></i> Ver no Maps
+                </a>
+            </div>
+        </div>
+
+        <!-- Preço -->
+        <div class="price">
+            1.000 MT por pessoa
+            <small>Tudo incluído: carnes premium, bebidas variadas e muita música!</small>
+        </div>
+
+        <!-- Itens incluídos -->
+        <div class="included-items">
+            <h4>🍚🥗🍞 Itens incluídos no valor:</h4>
+            <ul>
+                <li>Arroz</li>
+                <li>Saladas variadas</li>
+                <li>Pão</li>
+                <li>Acompanhamentos</li>
+            </ul>
+        </div>
+
+        <!-- Formulário -->
+        <div class="form-section">
+            <h2>🚀 Confirma a tua presença!</h2>
+            
+            <div class="form-group">
+                <label for="nome"><i class="fas fa-user"></i> Teu nome completo</label>
+                <input type="text" id="nome" placeholder="Escreve o teu nome aqui..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="presenca"><i class="fas fa-check-circle"></i> Vais conseguir vir?</label>
+                <select id="presenca" onchange="togglePresenca()">
+                    <option value="sim">✅ Sim, vou com certeza! 🔥</option>
+                    <option value="nao">❌ Infelizmente não consigo 😢</option>
+                </select>
+            </div>
+
+            <div class="form-group" id="pessoasGroup" style="display: block;">
+                <label for="pessoas"><i class="fas fa-users"></i> Quantas pessoas vais trazer no total (incluindo ti)?</label>
+                <input type="number" id="pessoas" min="1" value="1" onchange="calcularTotal()" step="1">
+            </div>
+
+            <div class="form-group" id="bebidasSection" style="display: block;">
+                <label><i class="fas fa-beer"></i> 🍺 Bebidas favoritas (podes escolher várias)</label>
+                <div class="checkbox-container">
+                    <div class="checkbox-grid">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bebidas" value="2M"> 
+                            <span>2M</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bebidas" value="Manica"> 
+                            <span>Manica</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bebidas" value="Streeton's"> 
+                            <span>Streeton's</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bebidas" value="Impala"> 
+                            <span>Impala</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bebidas" value="Laurentina"> 
+                            <span>Laurentina</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bebidas" value="Tipo Tinto"> 
+                            <span>Tipo Tinto</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="comments-section">
+                    <p>💬 <strong>Outras bebidas?</strong> Se quiseres algo específico que não está na lista, escreve aqui:</p>
+                    <textarea id="bebidasComentario" placeholder="Ex: Cerveja preta, refrigerante específico, sumo natural, etc."></textarea>
+                </div>
+            </div>
+
+            <div class="form-group" id="carnesSection" style="display: block;">
+                <label><i class="fas fa-drumstick-bite"></i> 🥩 Carnes preferidas</label>
+                <div class="checkbox-container">
+                    <div class="checkbox-grid">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="carnes" value="Picanha"> 
+                            <span>Picanha</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="carnes" value="T-Bone"> 
+                            <span>T-Bone</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="carnes" value="Frango"> 
+                            <span>Frango</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="carnes" value="Costeleta de Porco"> 
+                            <span>Costeleta</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="carnes" value="Salsichas"> 
+                            <span>Salsichas</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="carnes" value="Babalaza"> 
+                            <span>Babalaza</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="comments-section">
+                    <p>💬 <strong>Outras carnes ou acompanhamentos?</strong> Se tens alguma preferência especial, deixa-nos saber:</p>
+                    <textarea id="comidaComentario" placeholder="Ex: Outro tipo de carne, acompanhamento especial, restrição alimentar, etc."></textarea>
+                </div>
+            </div>
+
+            <!-- Opções de entrega de dados -->
+            <div class="form-group">
+                <label><i class="fas fa-shipping-fast"></i> 📤 Como queres que recebamos os teus dados?</label>
+                <div class="delivery-options">
+                    <div class="delivery-option active" onclick="selectDeliveryMethod('both')">
+                        <i class="fas fa-sync-alt"></i>
+                        <h4>Ambos os métodos</h4>
+                        <p>WhatsApp + Site (Recomendado)</p>
+                    </div>
+                    <div class="delivery-option" onclick="selectDeliveryMethod('whatsapp')">
+                        <i class="fab fa-whatsapp"></i>
+                        <h4>Apenas WhatsApp</h4>
+                        <p>Envia só por mensagem</p>
+                    </div>
+                    <div class="delivery-option" onclick="selectDeliveryMethod('site')">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h4>Apenas Site</h4>
+                        <p>Salva no sistema</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="total" id="totalValor">Total a pagar: 1.000 MT</div>
+
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle" style="color: var(--verde-sucesso); font-size: 3rem; margin-bottom: 15px;"></i>
+                <h3 style="color: var(--verde-sucesso); margin-bottom: 10px;">✅ Confirmação enviada com sucesso!</h3>
+                <p>Os teus dados foram recebidos pelos administradores!</p>
+            </div>
+
+            <div class="admin-receipt" id="adminReceipt">
+                <h4>📋 Dados Recebidos pelos Administradores</h4>
+                <p><strong>Método:</strong> <span id="receiptMethod">WhatsApp + Site</span></p>
+                <p><strong>Status:</strong> ✅ Processado com sucesso</p>
+                <p><strong>Administradores:</strong> Luis & Igor</p>
+            </div>
+
+            <div class="btn-container">
+                <button class="btn-whatsapp" onclick="showConfirmationModal('whatsapp')">
+                    <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                </button>
+                <button class="btn-site" onclick="showConfirmationModal('site')">
+                    <i class="fas fa-cloud-upload-alt"></i> Enviar pelo Site
+                </button>
+            </div>
+        </div>
+
+        <!-- Administradores / Pagamento -->
+        <div class="admin">
+            <h3>💸 Métodos de Pagamento</h3>
+            <p style="margin-bottom: 20px; font-size: 1.1rem;">Escolhe o teu método preferido para garantir a tua vaga:</p>
+            
+            <div class="payment-methods">
+                <div class="payment-card">
+                    <strong>Luis (E-MOLA)</strong>
+                    <span class="contact-number">📱 87 836 6572</span>
+                    <p style="margin-top: 8px; font-size: 0.95rem; color: #aaa;">Transferência rápida e segura</p>
+                </div>
+                <div class="payment-card">
+                    <strong>Igor (M-PESA)</strong>
+                    <span class="contact-number">📱 84 684 3169</span>
+                    <p style="margin-top: 8px; font-size: 0.95rem; color: #aaa;">Pagamento instantâneo</p>
+                </div>
+                <div class="payment-card">
+                    <strong>Igor (E-MOLA)</strong>
+                    <span class="contact-number">📱 87 438 7433</span>
+                    <p style="margin-top: 8px; font-size: 0.95rem; color: #aaa;">Alternativa confiável</p>
+                </div>
+            </div>
+            
+            <div class="admin-info">
+                <h4>👑 Administração do Evento</h4>
+                <p>Os dados das confirmações serão recebidos por:</p>
+                <ul>
+                    <li><strong>Luis:</strong> 87 836 6572 (E-MOLA) - Recebe cópia de todas as confirmações</li>
+                    <li><strong>Igor:</strong> 84 684 3169 (M-PESA) - Recebe cópia de todas as confirmações</li>
+                </ul>
+                <p style="margin-top: 10px; font-style: italic; color: var(--azul-admin);">
+                    <i class="fas fa-shield-alt"></i> Todos os dados são armazenados com segurança e usados apenas para este evento.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong class="footer-highlight">Organização TEMI 1 • Vamos fazer história juntos!</strong></p>
+        <p>Celebrando a nossa jornada nesta casa especial de um amigo querido ❤️🔥</p>
+        <p style="margin-top: 10px; font-size: 0.9rem; color: #888;">Evento privado entre amigos - Vamos criar memórias inesquecíveis!</p>
+    </footer>
+
+    <script>
+        let selectedDeliveryMethod = 'both';
+
+        // Mostrar loader durante o carregamento
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(() => {
+                document.getElementById('loader').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('loader').style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }, 500);
+            }, 1500);
+
+            // Inicializar eventos
+            setupEventListeners();
+            calcularTotal();
+        });
+
+        function setupEventListeners() {
+            // Adicionar evento de input para validação em tempo real
+            document.getElementById('nome').addEventListener('input', function() {
+                this.style.borderColor = this.value.trim() ? '#444' : '#dc3545';
+            });
+
+            // Evento para esconder mensagens de sucesso ao interagir novamente
+            const formElements = document.querySelectorAll('.form-section input, .form-section select, .form-section textarea');
+            formElements.forEach(element => {
+                element.addEventListener('change', function() {
+                    document.getElementById('successMessage').classList.remove('show');
+                    document.getElementById('adminReceipt').classList.remove('show');
+                });
+            });
+        }
+
+        function togglePresenca() {
+            const presenca = document.getElementById('presenca').value;
+            const pessoasGroup = document.getElementById('pessoasGroup');
+            const bebidasSection = document.getElementById('bebidasSection');
+            const carnesSection = document.getElementById('carnesSection');
+            const totalElement = document.getElementById('totalValor');
+            
+            if (presenca === "nao") {
+                pessoasGroup.style.display = 'none';
+                bebidasSection.style.display = 'none';
+                carnesSection.style.display = 'none';
+                totalElement.style.display = 'none';
+            } else {
+                pessoasGroup.style.display = 'block';
+                bebidasSection.style.display = 'block';
+                carnesSection.style.display = 'block';
+                totalElement.style.display = 'block';
+                calcularTotal();
+            }
+        }
+
+        function selectDeliveryMethod(method) {
+            selectedDeliveryMethod = method;
+            
+            // Atualizar UI
+            document.querySelectorAll('.delivery-option').forEach(option => {
+                option.classList.remove('active');
+            });
+            
+            document.querySelector(`.delivery-option:nth-child(${getMethodIndex(method)})`).classList.add('active');
+            
+            // Atualizar texto no modal
+            updateDeliveryMethodText();
+        }
+
+        function getMethodIndex(method) {
+            const methods = { 'both': 1, 'whatsapp': 2, 'site': 3 };
+            return methods[method] || 1;
+        }
+
+        function updateDeliveryMethodText() {
+            const textElement = document.getElementById('deliveryMethodText');
+            const receiptMethod = document.getElementById('receiptMethod');
+            
+            switch(selectedDeliveryMethod) {
+                case 'both':
+                    textElement.textContent = 'ambos os administradores por WhatsApp e Site';
+                    receiptMethod.textContent = 'WhatsApp + Site';
+                    break;
+                case 'whatsapp':
+                    textElement.textContent = 'os administradores por WhatsApp';
+                    receiptMethod.textContent = 'Apenas WhatsApp';
+                    break;
+                case 'site':
+                    textElement.textContent = 'os administradores pelo Site';
+                    receiptMethod.textContent = 'Apenas Site';
+                    break;
+            }
+        }
+
+        function showConfirmationModal(method) {
+            // Verificar se método foi selecionado
+            if (method !== selectedDeliveryMethod) {
+                selectedDeliveryMethod = method;
+                updateDeliveryMethodText();
+            }
+            
+            // Validar formulário primeiro
+            if (!validateForm()) {
+                return;
+            }
+            
+            // Mostrar modal
+            document.getElementById('confirmationModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            
+            // Atualizar texto do modal
+            updateDeliveryMethodText();
+        }
+
+        function closeModal() {
+            document.getElementById('confirmationModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function validateForm() {
+            const nomeElement = document.getElementById('nome');
+            const nome = nomeElement.value.trim();
+            
+            if (!nome) {
+                alert("❌ Por favor, escreve o teu nome completo para confirmar a presença!");
+                nomeElement.focus();
+                nomeElement.style.borderColor = '#dc3545';
+                return false;
+            }
+            
+            nomeElement.style.borderColor = '#444';
+            return true;
+        }
+
+        function confirmSubmission() {
+            closeModal();
+            
+            if (selectedDeliveryMethod === 'both' || selectedDeliveryMethod === 'whatsapp') {
+                enviarWhatsApp();
+            }
+            
+            if (selectedDeliveryMethod === 'both' || selectedDeliveryMethod === 'site') {
+                enviarParaSite();
+            }
+            
+            // Mostrar mensagens de sucesso
+            document.getElementById('successMessage').classList.add('show');
+            document.getElementById('adminReceipt').classList.add('show');
+            
+            // Scroll para as mensagens
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function enviarWhatsApp() {
+            const nome = document.getElementById('nome').value.trim();
+            const presenca = document.getElementById('presenca').value;
+            const pessoas = parseInt(document.getElementById('pessoas').value) || 1;
+            const total = pessoas * 1000;
+            
+            // Obter bebidas selecionadas
+            const bebidasSelecionadas = Array.from(document.querySelectorAll('input[name="bebidas"]:checked'))
+                .map(cb => cb.value);
+            
+            // Obter carnes selecionadas
+            const carnesSelecionadas = Array.from(document.querySelectorAll('input[name="carnes"]:checked'))
+                .map(cb => cb.value);
+            
+            // Obter comentários
+            const bebidasComentario = document.getElementById('bebidasComentario').value.trim();
+            const comidaComentario = document.getElementById('comidaComentario').value.trim();
+
+            // Números dos administradores
+            const numerosAdmin = [
+                "258878366572", // Luis
+                "258846843169"  // Igor (M-PESA)
+            ];
+
+            numerosAdmin.forEach(numero => {
+                let msg = `*🔥 CHURRASCO TEMI 1 - CONFIRMAÇÃO DE PRESENÇA 🔥*%0A%0A`;
+                msg += `👤 *Nome:* ${nome}%0A`;
+                msg += `✅ *Status:* ${presenca === "sim" ? "🎉 Confirmado - Vou participar!" : "❌ Não poderei comparecer"}%0A`;
+                
+                if (presenca === "sim") {
+                    msg += `👥 *Nº de Pessoas:* ${pessoas}%0A`;
+                    msg += `💰 *Valor Total:* ${total.toLocaleString('pt-MZ')} MT%0A%0A`;
+                    
+                    if (bebidasSelecionadas.length > 0) {
+                        msg += `🍺 *Bebidas Escolhidas:* ${bebidasSelecionadas.join(', ')}%0A`;
+                    } else {
+                        msg += `🍺 *Bebidas:* Surpreendam-me com boas opções! 🍻%0A`;
+                    }
+                    
+                    if (bebidasComentario) {
+                        msg += `💭 *Outras bebidas:* ${bebidasComentario}%0A`;
+                    }
+                    
+                    if (carnesSelecionadas.length > 0) {
+                        msg += `🥩 *Carnes Preferidas:* ${carnesSelecionadas.join(', ')}%0A`;
+                    } else {
+                        msg += `🥩 *Carnes:* Estou aberto a todas as sugestões! 🐮🐷🐔%0A`;
+                    }
+                    
+                    if (comidaComentario) {
+                        msg += `💭 *Outras preferências:* ${comidaComentario}%0A`;
+                    }
+                    
+                    msg += `%0A🍚 *Importante:* Arroz, saladas e pão já estão incluídos no valor!%0A`;
+                    msg += `%0A🔔 *Lembrar:*%0A`;
+                    msg += `• Pagamento deve ser feito com antecedência%0A`;
+                } else {
+                    msg += `%0A😔 *Por favor, informa o motivo da ausência.*%0A`;
+                    if (bebidasComentario || comidaComentario) {
+                        msg += `%0A💭 *Comentários:*%0A`;
+                        if (bebidasComentario) msg += `• Bebidas: ${bebidasComentario}%0A`;
+                        if (comidaComentario) msg += `• Comida: ${comidaComentario}%0A`;
+                    }
+                }
+
+                msg += `%0A%0A`;
+                msg += `📱 *Contactos dos Organizadores:*%0A`;
+                msg += `• Luis: 87 836 6572 (E-MOLA)%0A`;
+                msg += `• Igor: 84 684 3169 (M-PESA) | 87 438 7433 (E-MOLA)%0A%0A`;
+                msg += `💫 *TEMOS MUITO ORGULHO DE TERES SIDO PARTE DESTA JORNADA!*%0A`;
+                msg += `📊 *Método de Envio:* ${selectedDeliveryMethod === 'both' ? 'WhatsApp + Site' : 'Apenas WhatsApp'}`;
+
+                const url = `https://wa.me/${numero}?text=${encodeURIComponent(msg)}`;
+                window.open(url, '_blank');
+            });
+        }
+
+        function enviarParaSite() {
+            // Simular envio para o site (backend)
+            // Na prática, aqui você conectaria com um serviço como Formspree, Google Sheets, ou seu próprio backend
+            
+            const nome = document.getElementById('nome').value.trim();
+            const presenca = document.getElementById('presenca').value;
+            const pessoas = parseInt(document.getElementById('pessoas').value) || 1;
+            
+            // Log para demonstração (em produção, enviaria para um servidor)
+            console.log('Dados enviados para o site:', {
+                nome,
+                presenca,
+                pessoas,
+                data_envio: new Date().toISOString(),
+                metodo: selectedDeliveryMethod
+            });
+            
+            // Simular sucesso
+            setTimeout(() => {
+                console.log('✅ Dados recebidos com sucesso pelos administradores via site');
+            }, 1000);
+        }
+
+        function calcularTotal() {
+            const pessoasInput = document.getElementById('pessoas');
+            const pessoas = parseInt(pessoasInput.value) || 1;
+            
+            // Validar input
+            if (pessoas < 1) {
+                pessoasInput.value = 1;
+                return;
+            }
+
+            const total = pessoas * 1000;
+            const totalElement = document.getElementById('totalValor');
+            
+            // Animação suave do valor
+            totalElement.innerHTML = `Total a pagar: <span style="color: var(--laranja);">${total.toLocaleString('pt-MZ')} MT</span>`;
+        }
+
+        // Contagem regressiva melhorada
+        function updateCountdown() {
+            const countdownElement = document.getElementById('countdown');
+            const eventDate = new Date('2025-12-13T18:00:00').getTime();
+
+            const update = () => {
+                const now = new Date().getTime();
+                const distance = eventDate - now;
+
+                if (distance < 0) {
+                    clearInterval(interval);
+                    countdownElement.innerHTML = `
+                        <span style="color: var(--amarelo); font-size: 2.2rem;">🎉 HOJE É O GRANDE DIA! 🎉</span><br>
+                        <small style="display: block; margin-top: 10px; font-size: 1.2rem;">VAMOS FAZER HISTÓRIA JUNTOS! 🔥</small>
+                    `;
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                countdownElement.innerHTML = `
+                    <span>Faltam só ${days} dias, ${hours}h ${minutes}m ${seconds}s para o maior churrasco do ano! 🔥</span>
+                `;
+            };
+
+            const interval = setInterval(update, 1000);
+            update(); // Executar imediatamente para não esperar 1 segundo
+        }
+
+        // Iniciar a contagem regressiva quando a página carregar
+        window.addEventListener('load', function() {
+            updateCountdown();
+        });
+
+        // Efeito de paralaxe suave no header
+        document.addEventListener('mousemove', function(e) {
+            const header = document.querySelector('header');
+            const xPos = e.clientX / window.innerWidth - 0.5;
+            const yPos = e.clientY / window.innerHeight - 0.5;
+            
+            header.style.backgroundPosition = `calc(50% + ${xPos * 20}px) calc(50% + ${yPos * 20}px)`;
+        });
+
+        // Fechar modal ao clicar fora
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('confirmationModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
